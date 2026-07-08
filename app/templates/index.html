@@ -1,0 +1,44 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disease Prediction System</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Disease Prediction System</h1>
+
+        <p class="subtitle">
+            Predict the likelihood of common diseases using trained Machine Learning models.
+        </p>
+
+        <div class="card-container">
+
+            <a href="{{ url_for('diabetes') }}" class="card">
+                <h2>🩸 Diabetes</h2>
+                <p>Predict diabetes using patient health measurements.</p>
+            </a>
+
+            <a href="{{ url_for('heart') }}" class="card">
+                <h2>❤️ Heart Disease</h2>
+                <p>Predict the risk of heart disease from clinical features.</p>
+            </a>
+
+            <a href="{{ url_for('kidney') }}" class="card">
+                <h2>🩺 Kidney Disease</h2>
+                <p>Predict chronic kidney disease using laboratory measurements.</p>
+            </a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
