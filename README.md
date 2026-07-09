@@ -26,3 +26,32 @@ The project demonstrates the complete machine learning workflow, including:
 - Automatic best model selection
 - Saved trained models
 - Flask web interface
+
+---
+
+---
+
+## 🛠️ Technologies Used
+
+- Python 3.12
+- Pandas
+- NumPy
+- Scikit-learn
+- TensorFlow / Keras
+- Flask
+- Joblib
+- Matplotlib
+- Jupyter Notebook
+
+---
+
+## 🤖 Machine Learning Models
+
+The following machine learning algorithms were trained and compared:
+
+- Logistic Regression
+- Decision Tree
+- Random Forest
+- Neural Network (TensorFlow / Keras)
+
+The best-performing model for each dataset was saved and integrated into the Flask application.
